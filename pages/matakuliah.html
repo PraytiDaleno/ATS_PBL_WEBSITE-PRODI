@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daftar Matakuliah - Teknik Informatika</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <!-- Hamburger Menu -->
+    <input type="checkbox" id="menu-toggle" class="menu-toggle">
+    
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="logo">
+                <label for="menu-toggle" class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </label>
+                <a href="../index.html" class="logo-text">Teknik Informatika</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Sidebar Menu -->
+    <div class="sidebar">
+        <label for="menu-toggle" class="close-btn">&times;</label>
+        <ul class="menu-list">
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="matakuliah.html">Daftar Matakuliah</a></li>
+            <li><a href="dosen.html">Daftar Dosen</a></li>
+        </ul>
+    </div>
+
+    <!-- Overlay -->
+    <label for="menu-toggle" class="overlay"></label>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Page Header -->
+        <section class="page-header">
+            <div class="container">
+                <h1>Daftar Matakuliah</h1>
+                <p>Galeri lengkap matakuliah yang ditawarkan di Program Studi Teknik Informatika</p>
+            </div>
+        </section>
+
+        <!-- Courses Section -->
+        <section class="table-section">
+            <div class="container">
+                <h2>Matakuliah Tersedia</h2>
+                <div class="table-responsive">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>No.</th>
+                                <th>Kode Matakuliah</th>
+                                <th>Nama Matakuliah</th>
+                                <th>SKS</th>
+                                <th>Semester</th>
+                                <th>Prasyarat</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>1</td>
+                                <td>INF101</td>
+                                <td>Pemrograman Dasar</td>
+                                <td>3</td>
+                                <td>1</td>
+                                <td>-</td>
+                            </tr>
+                            <tr>
+                                <td>2</td>
+                                <td>INF102</td>
+                                <td>Struktur Data</td>
+                                <td>4</td>
+                                <td>2</td>
+                                <td>INF101</td>
+                            </tr>
+                            <tr>
+                                <td>3</td>
+                                <td>INF103</td>
+                                <td>Algoritma</td>
+                                <td>3</td>
+                                <td>2</td>
+                                <td>INF101</td>
+                            </tr>
+                            <tr>
+                                <td>4</td>
+                                <td>INF201</td>
+                                <td>Basis Data</td>
+                                <td>4</td>
+                                <td>3</td>
+                                <td>INF102</td>
+                            </tr>
+                            <tr>
+                                <td>5</td>
+                                <td>INF202</td>
+                                <td>Pemrograman Web</td>
+                                <td>4</td>
+                                <td>3</td>
+                                <td>INF101</td>
+                            </tr>
+                            <tr>
+                                <td>6</td>
+                                <td>INF203</td>
+                                <td>Sistem Operasi</td>
+                                <td>3</td>
+                                <td>3</td>
+                                <td>INF101</td>
+                            </tr>
+                            <tr>
+                                <td>7</td>
+                                <td>INF204</td>
+                                <td>Jaringan Komputer</td>
+                                <td>3</td>
+                                <td>4</td>
+                                <td>INF203</td>
+                            </tr>
+                            <tr>
+                                <td>8</td>
+                                <td>INF301</td>
+                                <td>Keamanan Siber</td>
+                                <td>3</td>
+                                <td>5</td>
+                                <td>INF204</td>
+                            </tr>
+                            <tr>
+                                <td>9</td>
+                                <td>INF302</td>
+                                <td>Machine Learning</td>
+                                <td>4</td>
+                                <td>5</td>
+                                <td>INF102</td>
+                            </tr>
+                            <tr>
+                                <td>10</td>
+                                <td>INF303</td>
+                                <td>Kecerdasan Buatan</td>
+                                <td>4</td>
+                                <td>6</td>
+                                <td>INF302</td>
+                            </tr>
+                            <tr>
+                                <td>11</td>
+                                <td>INF304</td>
+                                <td>Pengembangan Aplikasi Mobile</td>
+                                <td>3</td>
+                                <td>6</td>
+                                <td>INF202</td>
+                            </tr>
+                            <tr>
+                                <td>12</td>
+                                <td>INF401</td>
+                                <td>Proyek Akhir</td>
+                                <td>6</td>
+                                <td>7</td>
+                                <td>Lulus 100 SKS</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- Info Section -->
+        <section class="info-section">
+            <div class="container">
+                <h2>Informasi Matakuliah</h2>
+                <div class="info-grid">
+                    <div class="info-card">
+                        <h3>Sistem Kredit</h3>
+                        <p>Setiap matakuliah memiliki nilai kredit semester (SKS) yang menunjukkan beban pembelajaran. 1 SKS setara dengan 50 menit tatap muka per minggu selama satu semester.</p>
+                    </div>
+                    <div class="info-card">
+                        <h3>Prasyarat</h3>
+                        <p>Beberapa matakuliah memerlukan penyelesaian matakuliah prasyarat terlebih dahulu untuk memastikan mahasiswa memiliki dasar pengetahuan yang cukup.</p>
+                    </div>
+                    <div class="info-card">
+                        <h3>Jadwal Kuliah</h3>
+                        <p>Jadwal kuliah akan diumumkan pada awal semester. Mahasiswa dapat melihat detail waktu dan lokasi kuliah melalui portal akademik.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Teknik Informatika - Politeknik Negeri Manado. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
+
+<style>
+    .page-header {
+        background: linear-gradient(135deg, #001f3f, #000d1f);
+        color: white;
+        padding: 3rem 0;
+        text-align: center;
+    }
+
+    .page-header h1 {
+        font-size: 2.5rem;
+        margin-bottom: 0.5rem;
+    }
+
+    .page-header p {
+        font-size: 1.1rem;
+        opacity: 0.9;
+    }
+
+    .info-section {
+        padding: 4rem 0;
+        background-color: #f5f7fa;
+    }
+
+    .info-section h2 {
+        text-align: center;
+        color: #001f3f;
+        font-size: 2rem;
+        margin-bottom: 2rem;
+    }
+
+    .info-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 2rem;
+    }
+
+    .info-card {
+        background-color: white;
+        padding: 2rem;
+        border-radius: 8px;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        transition: all 0.3s ease;
+    }
+
+    .info-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+    }
+
+    .info-card h3 {
+        color: #001f3f;
+        margin-bottom: 1rem;
+        font-size: 1.2rem;
+    }
+
+    .info-card p {
+        color: #666;
+        line-height: 1.6;
+    }
+</style>
